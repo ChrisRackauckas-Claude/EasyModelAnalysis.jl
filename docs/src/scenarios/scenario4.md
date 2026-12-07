@@ -53,7 +53,9 @@ I_staff = 100
 
 > Time/Setting: It is late 2021 and you are planning for the Spring 2022 term at the University of Michigan (Ann Arbor campus) beginning in early January 2022. For the purpose of this scenario, consider a four-month period that begins > January 1st and ends May 1st.
 
-```julia
+```@example scenario4
+using Dates
+
 tstart = Date(2022, 01, 01)
 tend = Date(2022, 05, 01)
 tdays = (tend - tstart).value
