@@ -1,6 +1,6 @@
 # Scenario 4: Testing and Return to Campus
 
-> Note: most snippets on this page are not executed during documentation
+> Note: the snippets on this page are not executed during documentation
 > builds because AlgebraicPetri does not yet support the ModelingToolkit v11
 > stack required by this package.
 
@@ -18,7 +18,7 @@ using Dates
 > University of Michigan (Ann Arbor campus)
 > QUESTION: TA1 reachback for total population?
 
-```@example scenario4
+```julia
 #=
 From: https://obp.umich.edu/wp-content/uploads/pubdata/almanac/Almanac_Ch1_June2022.pdf#:~:text=Based%20on%20the%20November%202021,All%20other%20staff%20total%2015%2C795.
 Undergraduate Students ................................ 32,282
@@ -45,7 +45,7 @@ NN = N_ugrad + N_grad + N_staff
 > Graduate/professional=250
 > Faculty/staff=100
 
-```@example scenario4
+```julia
 I_ugrad = 750
 I_grad = 250
 I_staff = 100
@@ -53,9 +53,7 @@ I_staff = 100
 
 > Time/Setting: It is late 2021 and you are planning for the Spring 2022 term at the University of Michigan (Ann Arbor campus) beginning in early January 2022. For the purpose of this scenario, consider a four-month period that begins > January 1st and ends May 1st.
 
-```@example scenario4
-using Dates
-
+```julia
 tstart = Date(2022, 01, 01)
 tend = Date(2022, 05, 01)
 tdays = (tend - tstart).value
